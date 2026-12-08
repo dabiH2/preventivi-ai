@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preventivi AI: smetti di scrivere preventivi. Inizia a vincerli.</title>
+<meta name="description" content="Dal brief al preventivo professionale in 2 minuti. Per freelance e microstudi italiani. Waitlist aperta: primi 20 con accesso a vita scontato.">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b27; --panel2:#1c2333;
+    --ink:#e8edf5; --muted:#9aa7bd; --accent:#4f8ef7; --accent2:#6ee7b7;
+    --warn:#f7b84f; --border:#2a3348; --radius:14px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;font-size:17px}
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px}
+  a{color:var(--accent)}
+  /* HERO */
+  .hero{padding:56px 0 40px;text-align:left}
+  .badge{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--accent2);border:1px solid var(--accent2);border-radius:999px;padding:4px 12px;margin-bottom:20px;text-transform:uppercase}
+  h1{font-size:clamp(30px,7vw,44px);line-height:1.15;font-weight:800;letter-spacing:-.02em}
+  h1 .hl{color:var(--accent)}
+  .hero p.sub{margin-top:16px;font-size:clamp(17px,4vw,20px);color:var(--muted)}
+  .hero p.sub strong{color:var(--ink)}
+  .painmath{margin-top:22px;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;font-size:15px;color:var(--muted)}
+  .painmath b{color:var(--warn);font-size:17px}
+  /* CTA */
+  .cta{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 28px;border-radius:12px;margin-top:26px;transition:filter .15s}
+  .cta:hover{filter:brightness(1.12)}
+  .cta.ghost{background:transparent;border:1.5px solid var(--accent);color:var(--accent);font-size:16px;margin-top:12px}
+  .ctanote{text-align:center;font-size:13px;color:var(--muted);margin-top:10px}
+  /* SECTIONS */
+  section{padding:44px 0;border-top:1px solid var(--border)}
+  h2{font-size:clamp(23px,5.5vw,30px);font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+  .lead{color:var(--muted);margin-bottom:24px}
+  /* STEPS */
+  .step{display:flex;gap:16px;background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;margin-bottom:12px;align-items:flex-start}
+  .stepnum{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:17px;margin-top:2px}
+  .step h3{font-size:17px;margin-bottom:3px}
+  .step p{font-size:15px;color:var(--muted)}
+  .steptime{margin-top:6px;text-align:center;font-size:15px;color:var(--accent2);font-weight:600}
+  /* NUMBERS */
+  .honest{background:var(--panel2);border-left:3px solid var(--warn);border-radius:0 var(--radius) var(--radius) 0;padding:14px 18px;font-size:14.5px;color:var(--muted);margin-bottom:20px}
+  .honest b{color:var(--ink)}
+  .grid{display:grid;grid-template-columns:1fr;gap:12px}
+  @media(min-width:560px){.grid{grid-template-columns:1fr 1fr 1fr}}
+  .stat{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:20px;text-align:center}
+  .stat .n{font-size:28px;font-weight:800;color:var(--accent2)}
+  .stat .l{font-size:13.5px;color:var(--muted);margin-top:6px}
+  .fonte{font-size:12.5px;color:var(--muted);margin-top:14px}
+  /* OFFER */
+  .offer{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1.5px solid var(--accent);border-radius:var(--radius);padding:26px 22px;margin-top:8px}
+  .offer .tag{display:inline-block;background:var(--accent);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:6px;padding:3px 10px;margin-bottom:14px}
+  .price{font-size:38px;font-weight:800}
+  .price small{font-size:16px;font-weight:600;color:var(--muted)}
+  .strike{color:var(--muted);text-decoration:line-through;font-size:16px;margin-left:8px}
+  .offer ul{list-style:none;margin:16px 0 4px}
+  .offer li{padding:7px 0 7px 28px;position:relative;font-size:15.5px}
+  .offer li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
+  .guarantee{margin-top:14px;font-size:14px;color:var(--muted);border-top:1px dashed var(--border);padding-top:14px}
+  /* FAQ */
+  details{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:14px 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;font-size:16px}
+  details p{margin-top:10px;font-size:15px;color:var(--muted)}
+  footer{padding:36px 0 48px;border-top:1px solid var(--border);font-size:13.5px;color:var(--muted);text-align:center}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <span class="badge">In arrivo · accesso anticipato</span>
+    <h1>Quanto tempo perdi sui <span class="hl">preventivi</span>?</h1>
+    <p class="sub">Se sei freelance o hai un microstudio, lo sai già: <strong>20-40 minuti a preventivo</strong>, ripartendo da zero ogni volta. E la maggior parte non chiude, perché troppo generici.</p>
+    <div class="painmath">
+      Facciamo i conti: con 10 preventivi al mese sono <b>3-7 ore al mese</b> di lavoro non fatturato. In un anno: <b>una-due settimane di lavoro regalate</b> a documenti che spesso finiscono ignorati.
+    </div>
+    <a class="cta" href="mailto:gdesimini@sdqsolutions.it?subject=Waitlist%20Preventivi%20AI&amp;body=Ciao!%0A%0AVoglio%20entrare%20nella%20waitlist%20di%20Preventivi%20AI.%0A%0ANome%3A%20%0AAttivit%C3%A0%20(es.%20sviluppatore%20freelance%2C%20designer%2C%20consulente)%3A%20%0AQuanti%20preventivi%20faccio%20al%20mese%3A%20%0AInteressa%20l%27offerta%20founding%20a%20vita%20(primi%2020)%3F%20s%C3%AC%20%2F%20no%0A%0AGrazie!">Entra in waitlist, è una semplice email</a>
+    <p class="ctanote">Niente form, niente tracciamenti: si apre una mail già pronta, la invii e sei dentro.</p>
+  </header>
+
+  <!-- COME FUNZIONA -->
+  <section id="come-funziona">
+    <h2>Come funziona</h2>
+    <p class="lead">Descrivi il lavoro, ricevi un preventivo professionale pronto da inviare. Non l'ennesimo editor: un documento persuasivo, tarato sulla tua nicchia.</p>
+    <div class="step">
+      <div class="stepnum">1</div>
+      <div><h3>Descrivi il brief</h3><p>Cinque righe: cliente, cosa vuole, vincoli, budget indicativo se c'è. Come lo racconteresti a un collega.</p></div>
+    </div>
+    <div class="step">
+      <div class="stepnum">2</div>
+      <div><h3>L'AI genera il preventivo</h3><p>Scope chiaro, prezzo con range motivato, condizioni, tempi e persino il messaggio di follow-up, con il linguaggio, le obiezioni e i prezzi tipici della tua nicchia, non frasi generiche.</p></div>
+    </div>
+    <div class="step">
+      <div class="stepnum">3</div>
+      <div><h3>Rivedi e invia</h3><p>Ritocchi quello che vuoi, esporti e mandi. Il tuo giudizio resta al comando: l'AI toglie la pagina bianca, non il tuo mestiere.</p></div>
+    </div>
+    <p class="steptime">⏱ Dal brief al preventivo pronto: circa 2 minuti.</p>
+  </section>
+
+  <!-- I NUMERI -->
+  <section id="numeri">
+    <h2>I numeri, senza fuffa</h2>
+    <div class="honest">
+      <b>Onestà prima di tutto:</b> il prodotto non è ancora pubblico, quindi qui non troverai testimonial. Trovi invece i dati di settore su cui è costruito il business case: verificabili e riferiti al software per proposte commerciali.
+    </div>
+    <div class="grid">
+      <div class="stat"><div class="n">20-40 min</div><div class="l">tempo medio speso per ogni proposta scritta a mano</div></div>
+      <div class="stat"><div class="n">26% → 38%</div><div class="l">win-rate: dal PDF generico via email a proposte strutturate e personalizzate</div></div>
+      <div class="stat"><div class="n">~9.000 €/anno</div><div class="l">ricavo recuperabile su 30 proposte/anno con progetto medio da 2.500 €</div></div>
+    </div>
+    <p class="fonte">Benchmark di settore sul software per proposte commerciali (win-rate medio con software dedicato ~45%). Il calcolo dei 9.000 €/anno: passare dal 26% al 38% di chiusura su 30 proposte da 2.500 € medi ≈ 3,6 progetti in più l'anno. Un solo deal in più ripaga lo strumento per anni.</p>
+  </section>
+
+  <!-- OFFERTA FOUNDING -->
+  <section id="offerta">
+    <h2>Offerta founding</h2>
+    <p class="lead">Lo costruiamo con i primi utenti, non per utenti immaginari. Per questo i primi 20 hanno condizioni che non torneranno.</p>
+    <div class="offer">
+      <span class="tag">Early-bird · solo i primi 20</span>
+      <div class="price">120 € <small>una tantum, accesso a vita</small><span class="strike">poi 59 €/mese</span></div>
+      <ul>
+        <li>Accesso a vita a tutte le funzioni del piano Pro, aggiornamenti inclusi</li>
+        <li>Onboarding diretto con chi lo costruisce: la tua nicchia entra nei modelli</li>
+        <li>Le tue richieste in cima alla roadmap (siete in 20, non in ventimila)</li>
+        <li>Prezzo bloccato per sempre: mai un rinnovo, mai un aumento</li>
+      </ul>
+      <div class="guarantee"><b>Garanzia semplice:</b> se entro 30 giorni dall'accesso non generi almeno una proposta che invii davvero a un cliente, rimborso pieno. Nessuna domanda.</div>
+      <a class="cta" href="mailto:gdesimini@sdqsolutions.it?subject=Waitlist%20Preventivi%20AI&amp;body=Ciao!%0A%0AVoglio%20entrare%20nella%20waitlist%20di%20Preventivi%20AI.%0A%0ANome%3A%20%0AAttivit%C3%A0%20(es.%20sviluppatore%20freelance%2C%20designer%2C%20consulente)%3A%20%0AQuanti%20preventivi%20faccio%20al%20mese%3A%20%0AInteressa%20l%27offerta%20founding%20a%20vita%20(primi%2020)%3F%20s%C3%AC%20%2F%20no%0A%0AGrazie!">Prenota il posto founding / entra in waitlist</a>
+      <p class="ctanote">Nessun pagamento adesso: rispondi alla mail e ti ricontattiamo noi. Il posto si conta dall'ordine di arrivo delle email.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>Domande oneste, risposte oneste</h2>
+    <details>
+      <summary>Il prodotto esiste già?</summary>
+      <p>No, ed è il punto. Prima verifichiamo che il problema valga la pena di essere risolto (questa pagina serve a questo), poi costruiamo, insieme ai primi 20. È il contrario di "costruisci e spera": nessuno paga nulla finché non c'è qualcosa da usare.</p>
+    </details>
+    <details>
+      <summary>Perché dovrei fidarmi?</summary>
+      <p>Perché non ti chiediamo soldi ora, solo un'email. E perché chi lo costruisce è un AI engineer senior che usa questi stessi strumenti per il proprio lavoro e per quello dei suoi clienti. Se il progetto non parte, l'unica cosa che avrai perso è un'email.</p>
+    </details>
+    <details>
+      <summary>Cosa succede dopo l'iscrizione?</summary>
+      <p>Ricevi una risposta personale (non una sequenza automatica), qualche domanda sulla tua attività e, se sei tra i primi 20 interessati all'offerta founding, le istruzioni per bloccare il posto. Alla prima versione utilizzabile, entri tu per primo.</p>
+    </details>
+    <details>
+      <summary>E i miei dati?</summary>
+      <p>Questa pagina non ha cookie, tracker, analytics o form collegati a servizi terzi. L'unico dato che ci dai è l'email che decidi tu di scrivere, e la usiamo solo per parlarti di questo prodotto.</p>
+    </details>
+  </section>
+
+  <footer>
+    <p><b>Preventivi AI</b> · un esperimento build-last del progetto CASH-SPRINT</p>
+    <p>Contatto: <a href="mailto:gdesimini@sdqsolutions.it">gdesimini@sdqsolutions.it</a></p>
+    <p>Pagina statica, zero cookie, zero tracciamenti.</p>
+  </footer>
+
+</div>
+</body>
+</html>
