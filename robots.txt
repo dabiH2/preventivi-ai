@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dabih2.github.io/preventivi-ai/sitemap.xml
